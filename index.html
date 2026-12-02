@@ -11,8 +11,6 @@
 <link rel="canonical" href="https://puranisell.pages.dev/">
 <link rel="icon" type="image/png" href="/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<!-- Webapp manifest (proxy se): isi se "Download App" button seedha webapp install karta hai -->
-<link rel="manifest" href="/app/manifest.json">
 <!-- Google Search Console verification meta tag yahan paste karein:
 <meta name="google-site-verification" content="YOUR_CODE"> -->
 
@@ -407,44 +405,25 @@ footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px}footer a:hove
   <img src="/icons/icon-192.png" alt="Puranisell"><h3>Install Puranisell</h3>
   <p style="color:#666;font-size:14px">iPhone me install ke liye Safari me ye steps follow karein:</p>
   <ol><li>Neeche <b>Open App</b> dabayein</li><li>Safari ke <b>Share</b> icon par tap karein</li><li><b>Add to Home Screen</b> chunein</li></ol>
-  <a class="btn btn-gold" style="width:100%" href="/app/?install=1">Open App</a>
+  <a class="btn btn-gold" style="width:100%" href="https://puranisell.puranisell.workers.dev/?install=1" id="iosOpen">Open App</a>
   <button class="ios-close" id="iosClose">Close</button>
 </div></div>
 <div class="toast" id="toast"></div>
 
 <script>
 // ===== SETTINGS =====
-var APP_PATH = "/app/";   // webapp (workers.dev) proxy ke zariye /app/ par dikhta hai
+// Webapp ka address. Badalna ho to sirf yahan badlein.
+var APP_URL = "https://puranisell.puranisell.workers.dev/";
 
-// Pehle se install ho to button "Open App" ban jaye
-var installed = window.matchMedia('(display-mode: standalone)').matches;
-var deferred = null;
 var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
-
 function toast(msg){var t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show')},3500)}
-function setLabel(txt){document.querySelectorAll('.dl-label').forEach(function(e){e.textContent=txt})}
 
-// App ka service worker register (install ke liye + offline)
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register(APP_PATH + 'service-worker.js').catch(function(){});
-}
-
-// Browser jab install ke liye taiyar ho
-window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
-window.addEventListener('appinstalled', function(){ deferred = null; setLabel('Open App'); toast('✅ Puranisell installed! Home screen par app dekhein.'); });
-
+// Download button: webapp khulta hai aur wahan "Install App" popup aata hai
 document.querySelectorAll('.js-dl').forEach(function(b){
   b.addEventListener('click', function(){
-    if (installed) { window.location.href = APP_PATH; return; }          // pehle se installed: app kholo
-    if (deferred) {                                                       // Android / Chrome / Edge: seedha install
-      deferred.prompt();
-      deferred.userChoice.then(function(c){ if(c.outcome==='accepted') toast('Installing Puranisell…'); deferred=null; });
-    } else if (isIOS) {                                                   // iPhone: steps dikhao
-      document.getElementById('iosModal').classList.add('show');
-    } else {                                                              // Prompt abhi ready nahi: app page par install flow
-      toast('Opening app to install…');
-      setTimeout(function(){ window.location.href = APP_PATH + '?install=1'; }, 700);
-    }
+    if (isIOS) { document.getElementById('iosModal').classList.add('show'); return; }   // iPhone: steps dikhao
+    toast('Opening app to install…');
+    setTimeout(function(){ window.location.href = APP_URL + '?install=1'; }, 500);
   });
 });
 document.getElementById('iosClose').addEventListener('click', function(){ document.getElementById('iosModal').classList.remove('show'); });

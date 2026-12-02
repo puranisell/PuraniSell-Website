@@ -1,16 +1,8 @@
-WEBSITE DEPLOY (puranisell.pages.dev)
-=====================================
-Is zip ki saari files GitHub repo ke ROOT me rakhein:
-  index.html, robots.txt, sitemap.xml, og-image.png
-  icons/            (icon-192.png, icon-512.png - apna logo isi naam se rakhein)
-  functions/app/[[path]].js   (yeh proxy hai - IS FOLDER KO MAT HATAYEIN)
+WEBSITE (puranisell.pages.dev) - sirf website, webapp nahi
+==========================================================
+Files GitHub repo ke ROOT me: index.html, robots.txt, sitemap.xml, og-image.png, icons/
+Cloudflare Pages: project name = puranisell | Build command khali | Output directory /
 
-Cloudflare Pages: GitHub repo connect karein, project name = puranisell
-Build command: khali | Output directory: /
-
-Webapp (puranisell.puranisell.workers.dev) jaisa hai waisa rehega.
-Website par /app/ us webapp ko dikhata hai, taaki Download button se install ho.
-Webapp ka address badalna ho to functions/app/[[path]].js me ORIGIN badlein.
-
-Firebase Console -> Authentication -> Settings -> Authorized domains me add karein:
-  puranisell.pages.dev
+Download button -> https://puranisell.puranisell.workers.dev/?install=1 kholta hai.
+Webapp me "Install App" popup dikhne ke liye webapp ko Puranisell.zip (naya version) se update karein.
+Webapp ka address badalna ho to index.html me APP_URL badlein.
