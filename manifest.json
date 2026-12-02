@@ -1,9 +1,0 @@
-{
-  "name": "PuraniSell Public Website",
-  "short_name": "PuraniSell",
-  "description": "Information and install entry point for the PuraniSell old-clothes booking app.",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#075b2a"
-}
