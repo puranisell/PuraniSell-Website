@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Puranisell – Sell Old Clothes in Kolkata | Free Doorstep Pickup & Instant Cash</title>
-<meta name="description" content="Sell your old clothes from home with Puranisell. Book free doorstep pickup in Kolkata, track your booking live and get paid instantly. Download the Puranisell app now.">
+<meta name="description" content="Sell your old clothes from home with Puranisell. Book free doorstep pickup in Kolkata, track your booking live and get paid instantly. App coming soon.">
 <meta name="keywords" content="sell old clothes Kolkata, old clothes buyer Kolkata, purane kapde bechein, old clothes pickup, sell used clothes online, doorstep pickup Kolkata, Puranisell app">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#730000">
 <link rel="canonical" href="https://puranisell.pages.dev/">
 <link rel="icon" type="image/png" href="/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
- 
+
 <meta name="google-site-verification" content="UIHwCttRhJXs5plZmrKDUBjlRriLIvTY9EVnyK7mnpE" />
 
 <meta property="og:type" content="website">
@@ -26,12 +26,11 @@
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Organization","name":"Puranisell","url":"https://puranisell.pages.dev/","telephone":"+91-9123094323","areaServed":{"@type":"City","name":"Kolkata"},"description":"Buys old clothes with free doorstep pickup in Kolkata."},
+{"@type":"Organization","name":"Puranisell","url":"https://puranisell.pages.dev/","areaServed":{"@type":"City","name":"Kolkata"},"description":"Buys old clothes with free doorstep pickup in Kolkata."},
 {"@type":"MobileApplication","name":"Puranisell","applicationCategory":"ShoppingApplication","operatingSystem":"Android, iOS, Web","description":"Book free doorstep pickup to sell old clothes in Kolkata, track your booking and get paid instantly.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Is pickup free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Doorstep pickup in Kolkata is free."}},
-{"@type":"Question","name":"How is the rate decided?","acceptedAnswer":{"@type":"Answer","text":"Check the rate chart in the app. The final rate is confirmed by our team at pickup based on quality and weight."}},
-{"@type":"Question","name":"How do I install the Puranisell app?","acceptedAnswer":{"@type":"Answer","text":"Tap the Download App button. On Android it installs in one tap. On iPhone use Safari, tap Share and choose Add to Home Screen."}}
+{"@type":"Question","name":"How is the rate decided?","acceptedAnswer":{"@type":"Answer","text":"Check the rate chart in the app. The final rate is confirmed by our team at pickup based on quality and weight."}}
 ]}]}
 </script>
 
@@ -51,14 +50,10 @@ section{padding:80px 0}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;border-radius:16px;font-weight:800;font-size:16px;border:2px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .25s;font-family:inherit}
-.btn:active{transform:scale(.97)}
 .btn-gold{background:linear-gradient(135deg,#ffe666,var(--g));color:var(--md);box-shadow:0 10px 28px rgba(255,215,0,.4)}
-.btn-gold:hover{box-shadow:0 14px 34px rgba(255,215,0,.6);transform:translateY(-2px)}
+.btn-gold:disabled{cursor:default}
 .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.12)}
 .btn-big{padding:18px 36px;font-size:18px}
-.btn svg{width:20px;height:20px;fill:currentColor}
-.pulse{animation:pulse 2.2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,215,0,.6)}70%{box-shadow:0 0 0 18px rgba(255,215,0,0)}100%{box-shadow:0 0 0 0 rgba(255,215,0,0)}}
 
 /* header */
 header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s}
@@ -134,8 +129,8 @@ nav ul a{opacity:.9}nav ul a:hover{color:var(--g);opacity:1}
 .marq span{margin:0 26px}
 @keyframes mq{to{transform:translateX(-50%)}}
 
-/* cards / bento */
-.grid{display:grid;gap:20px}.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+/* cards */
+.grid{display:grid;gap:20px}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
 .card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px 24px;transition:transform .25s,box-shadow .25s,border-color .25s}
 .card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(115,0,0,.12);border-color:#e4c9a8}
 .ico{width:58px;height:58px;border-radius:17px;background:linear-gradient(135deg,#fbeaea,#fff0c9);display:flex;align-items:center;justify-content:center;font-size:29px;margin-bottom:16px}
@@ -146,7 +141,6 @@ nav ul a{opacity:.9}nav ul a:hover{color:var(--g);opacity:1}
 
 /* steps */
 .alt{background:#fff}
-.steps{position:relative}
 .step{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:26px 22px;position:relative}
 .num{width:48px;height:48px;border-radius:50%;background:var(--m);color:var(--g);font:800 21px Georgia,serif;display:flex;align-items:center;justify-content:center;margin-bottom:14px;box-shadow:0 8px 18px rgba(115,0,0,.3)}
 .step h3{font-size:19px;color:var(--md);margin-bottom:6px}.step p{color:var(--mut);font-size:15px}
@@ -170,10 +164,6 @@ nav ul a{opacity:.9}nav ul a:hover{color:var(--g);opacity:1}
 .dl h2{font-size:clamp(28px,4.4vw,44px);margin-bottom:12px;position:relative}
 .dl p{opacity:.92;max-width:560px;margin:0 auto 26px;position:relative}
 .dl .btn{position:relative}
-.dl-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;text-align:left;position:relative}
-.dl-steps div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:18px 20px;font-size:14.5px}
-.dl-steps h4{color:var(--g);margin-bottom:6px;font-size:15.5px}
-.dl-steps ol{padding-left:18px}
 
 /* faq */
 details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:12px;transition:box-shadow .2s}
@@ -185,8 +175,8 @@ details[open] summary::after{content:"–"}
 details p{color:var(--mut);margin-top:10px}
 .faq{max-width:780px;margin:0 auto}
 
-.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.c{text-align:center}.c .ico{margin:0 auto 14px}.c h3{color:var(--md);font-size:19px}.c a{color:var(--m);font-weight:800}.c p{color:var(--mut)}
+.contact{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.c{text-align:center}.c .ico{margin:0 auto 14px}.c h3{color:var(--md);font-size:19px}.c p{color:var(--mut)}
 .legal{max-width:780px;font-size:14.5px;color:var(--mut)}.legal p{margin-bottom:10px}
 footer{background:#220000;color:#d8c2c2;padding:44px 0 26px;font-size:14px}
 .fg{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;margin-bottom:24px}
@@ -198,32 +188,21 @@ footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px}footer a:hove
 .rv{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
 
-/* toast + float */
-.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,30px);background:#222;color:#fff;padding:12px 20px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:100;max-width:90%;text-align:center}
-.toast.show{opacity:1;transform:translate(-50%,0)}
+/* float */
 .float{position:fixed;left:14px;right:14px;bottom:14px;z-index:60;display:none}
 .float .btn{width:100%;box-shadow:0 12px 30px rgba(0,0,0,.4)}
 
 @media(max-width:900px){
  section{padding:60px 0}.hero{padding:112px 0 70px}
  .hero-grid{grid-template-columns:1fr}.phone-wrap{margin-top:20px;padding-bottom:30px}
- .g4,.g3{grid-template-columns:repeat(2,1fr)}.wide{grid-column:span 2}
- .contact,.dl-steps{grid-template-columns:1fr}
- .g2{grid-template-columns:1fr}
+ .g4{grid-template-columns:repeat(2,1fr)}.wide{grid-column:span 2}
+ .contact,.g2{grid-template-columns:1fr}
  nav ul{display:none;position:absolute;top:68px;left:0;right:0;background:var(--md);flex-direction:column;padding:18px 24px;gap:16px}nav ul.open{display:flex}
  .menu-btn{display:block}.nav .btn{display:none}
  .float{display:block}body{padding-bottom:80px}.dl{padding:40px 20px}
 }
-@media(max-width:560px){.g4,.g3{grid-template-columns:1fr}.wide{grid-column:auto}}
+@media(max-width:560px){.g4{grid-template-columns:1fr}.wide{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.slide:first-child{opacity:1}}
-.ios{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
-.ios.show{display:flex}
-.ios-box{background:#fff;border-radius:22px;padding:26px 22px;max-width:360px;width:100%;text-align:center;color:var(--ink)}
-.ios-box img{width:70px;height:70px;border-radius:18px;margin-bottom:10px}
-.ios-box h3{color:var(--m);font-size:21px;margin-bottom:8px}
-.ios-box ol{text-align:left;font-size:14.5px;color:#444;padding-left:20px;margin:12px 0 18px}
-.ios-box ol li{margin-bottom:6px}
-.ios-close{background:none;border:none;color:#888;font-weight:700;margin-top:10px;cursor:pointer;font-size:14px}
 </style>
 </head>
 <body>
@@ -235,7 +214,7 @@ footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px}footer a:hove
       <li><a href="#features">App Features</a></li><li><a href="#how">How It Works</a></li>
       <li><a href="#executives">Pickup Executives</a></li><li><a href="#download">Download</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li>
     </ul></nav>
-    <button class="btn btn-gold js-dl"><svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg> Download App</button>
+    <button class="btn btn-gold" disabled>Coming Soon</button>
     <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
   </div>
 </header>
@@ -250,10 +229,10 @@ footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px}footer a:hove
       <p class="lead">Book a free doorstep pickup in the Puranisell app, track it live, and get paid instantly.</p>
       <p class="hindi">पुराने कपड़े बेचो, तुरंत कैश पाओ</p>
       <div class="cta">
-        <button class="btn btn-gold btn-big pulse js-dl"><svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg><span class="dl-label">Download App</span></button>
+        <button class="btn btn-gold btn-big" disabled>Coming Soon</button>
         <a href="#how" class="btn btn-ghost btn-big">How it works</a>
       </div>
-      <p class="note">Free · Installs in seconds · No Play Store needed</p>
+      <p class="note">📲 App jaldi aa raha hai</p>
       <div class="pills"><span>🚚 Free pickup</span><span>⚡ Instant payment</span><span>✅ Verified executives</span></div>
     </div>
     <div class="phone-wrap" aria-hidden="true">
@@ -306,7 +285,7 @@ footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px}footer a:hove
       <div class="card rv"><div class="ico">🖼️</div><h3>Offer banners</h3><p>See the latest offers and announcements on the home screen.</p></div>
       <div class="card rv"><div class="ico">🔐</div><h3>Secure login</h3><p>Sign in with Google or email and password. Forgot your password? Reset it by email.</p></div>
       <div class="card rv"><div class="ico">👤</div><h3>Your profile</h3><p>Keep your name, email and photo in your profile and log out any time.</p></div>
-      <div class="card rv"><div class="ico">🎧</div><h3>Help &amp; support</h3><p>Send a query from the app or call the helpline with one tap.</p></div>
+      <div class="card rv"><div class="ico">🎧</div><h3>Help &amp; support</h3><p>Send a query from the app.</p></div>
     </div>
   </div>
 </section>
@@ -314,8 +293,8 @@ footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px}footer a:hove
 <section id="how" class="alt">
   <div class="wrap">
     <div class="center rv"><span class="eyebrow">How it works</span><h2 class="title">From wardrobe to cash in 4 steps</h2><p class="sub">No shops, no travel. We come to you.</p></div>
-    <div class="grid g4 steps">
-      <div class="step rv"><div class="num">1</div><h3>Open the app</h3><p>Download Puranisell, sign in and choose the Old Clothes category.</p></div>
+    <div class="grid g4">
+      <div class="step rv"><div class="num">1</div><h3>Open the app</h3><p>Sign in to Puranisell and choose the Old Clothes category.</p></div>
       <div class="step rv"><div class="num">2</div><h3>Book a slot</h3><p>Fill in your details and pick the date and time that suits you.</p></div>
       <div class="step rv"><div class="num">3</div><h3>We pick up</h3><p>A verified executive visits you. Track and call them from the app.</p></div>
       <div class="step rv"><div class="num">4</div><h3>Get paid</h3><p>The rate is confirmed at pickup based on quality and weight. You are paid instantly.</p></div>
@@ -345,14 +324,9 @@ footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px}footer a:hove
 <section id="download">
   <div class="wrap">
     <div class="dl rv">
-      <h2>Download the Puranisell app</h2>
-      <p>One tap and Puranisell is on your home screen. It opens full-screen like any app and takes almost no space.</p>
-      <button class="btn btn-gold btn-big pulse js-dl"><svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg><span class="dl-label">Download App</span></button>
-      <div class="dl-steps">
-        <div><h4>🤖 Android (Chrome)</h4><ol><li>Tap Download App</li><li>Tap Install on the popup</li><li>Open from home screen</li></ol></div>
-        <div><h4>🍎 iPhone (Safari)</h4><ol><li>Tap Download App</li><li>Tap the Share icon</li><li>Choose Add to Home Screen</li></ol></div>
-        <div><h4>💻 Computer</h4><ol><li>Open in Chrome or Edge</li><li>Tap Download App</li><li>Confirm Install</li></ol></div>
-      </div>
+      <h2>Puranisell app coming soon</h2>
+      <p>Hamara app jaldi aa raha hai. Thoda intezaar kijiye!</p>
+      <button class="btn btn-gold btn-big" disabled>Coming Soon</button>
     </div>
   </div>
 </section>
@@ -376,7 +350,6 @@ footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px}footer a:hove
   <div class="wrap center">
     <div class="rv"><span class="eyebrow">Contact</span><h2 class="title">We're happy to help</h2><p class="sub">Questions about a pickup or the app? Reach out any time.</p></div>
     <div class="contact">
-      <div class="c card rv"><div class="ico">📞</div><h3>Call us</h3><a href="tel:+919123094323">+91 91230 94323</a></div>
       <div class="c card rv"><div class="ico">📍</div><h3>Service area</h3><p>Kolkata, West Bengal</p></div>
       <div class="c card rv"><div class="ico">💬</div><h3>In-app support</h3><p>App → Profile → Help &amp; Support</p></div>
     </div>
@@ -400,34 +373,9 @@ footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px}footer a:hove
   </div>
 </footer>
 
-<div class="float"><button class="btn btn-gold js-dl"><svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg><span class="dl-label">Download App</span></button></div>
-<div class="ios" id="iosModal"><div class="ios-box">
-  <img src="/icons/icon-192.png" alt="Puranisell"><h3>Install Puranisell</h3>
-  <p style="color:#666;font-size:14px">iPhone me install ke liye Safari me ye steps follow karein:</p>
-  <ol><li>Neeche <b>Open App</b> dabayein</li><li>Safari ke <b>Share</b> icon par tap karein</li><li><b>Add to Home Screen</b> chunein</li></ol>
-  <a class="btn btn-gold" style="width:100%" href="https://puranisell.puranisell.workers.dev/?install=1" id="iosOpen">Open App</a>
-  <button class="ios-close" id="iosClose">Close</button>
-</div></div>
-<div class="toast" id="toast"></div>
+<div class="float"><button class="btn btn-gold" disabled>Coming Soon</button></div>
 
 <script>
-// ===== SETTINGS =====
-// Webapp ka address. Badalna ho to sirf yahan badlein.
-var APP_URL = "https://puranisell.puranisell.workers.dev/";
-
-var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
-function toast(msg){var t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show')},3500)}
-
-// Download button: webapp khulta hai aur wahan "Install App" popup aata hai
-document.querySelectorAll('.js-dl').forEach(function(b){
-  b.addEventListener('click', function(){
-    if (isIOS) { document.getElementById('iosModal').classList.add('show'); return; }   // iPhone: steps dikhao
-    toast('Opening app to install…');
-    setTimeout(function(){ window.location.href = APP_URL + '?install=1'; }, 500);
-  });
-});
-document.getElementById('iosClose').addEventListener('click', function(){ document.getElementById('iosModal').classList.remove('show'); });
-
 // Menu, header, scroll reveal
 var menu=document.getElementById('menu');
 document.getElementById('menuBtn').addEventListener('click',function(){menu.classList.toggle('open')});
