@@ -84,15 +84,26 @@
       scrollbar-color: #555 #1c1c1c; scrollbar-width: thin;
     }
     .screenshot-card {
-      flex: 0 0 clamp(190px, 25vw, 270px); scroll-snap-align: start;
-      border-radius: 17px; overflow: hidden; background: var(--panel);
-      border: 1px solid var(--line); cursor: zoom-in;
+      flex: 0 0 clamp(190px, 25vw, 270px);
+      scroll-snap-align: start;
+      overflow: hidden;
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      padding: 0;
+      margin: 0;
+      cursor: zoom-in;
     }
     .screenshot-card img {
-      display: block; width: 100%; height: auto; aspect-ratio: 814 / 1536;
-      object-fit: contain; background: #090909;
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 814 / 1536;
+      object-fit: contain;
+      background: transparent;
+      border: 0;
+      border-radius: 0;
     }
-    .screenshot-card figcaption { color: #ddd; text-align: center; padding: 12px 8px; font-size: 15px; }
     .about-panel {
       display: none; color: #ccc; font-size: 17px; line-height: 1.75;
       padding: 28px 5px;
@@ -174,15 +185,12 @@
       <div class="screenshot-row" id="screenshotRow">
         <figure class="screenshot-card" data-full="assets/screenshots/splash-screen.jpg">
           <img src="assets/screenshots/splash-screen.jpg" alt="Puranisell splash screen">
-          <figcaption>Splash Screen</figcaption>
         </figure>
         <figure class="screenshot-card" data-full="assets/screenshots/home-screen.jpg">
           <img src="assets/screenshots/home-screen.jpg" alt="Puranisell home screen">
-          <figcaption>Home Screen</figcaption>
         </figure>
         <figure class="screenshot-card" data-full="assets/screenshots/support-screen.jpg">
           <img src="assets/screenshots/support-screen.jpg" alt="Puranisell help-line and support screen">
-          <figcaption>Help-line &amp; Support</figcaption>
         </figure>
       </div>
     </section>
